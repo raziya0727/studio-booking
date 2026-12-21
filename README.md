@@ -2,6 +2,8 @@
 
 AI-assisted Java portfolio practice project for reserving one-hour slots at a shared rehearsal studio. A plain HTML/CSS/JS form calls Spring Boot REST endpoints. Spring Data JPA saves reservations in PostgreSQL. A database constraint prevents overlapping requests from reserving the same hour.
 
+[Live demo](https://studio-booking-taupe-nine.vercel.app/) uses a shared demo database. Use sample activities only.
+
 ## Local setup
 
 1. Install Java 21, Maven and PostgreSQL.
