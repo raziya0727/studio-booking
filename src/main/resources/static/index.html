@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Booking</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#231b32;background:#f6f0fb;font:1rem/1.5 system-ui}main{width:min(710px,92%);margin:45px auto}h1{font:500 clamp(2.7rem,8vw,4.6rem)/1 Georgia;margin:0}form,li{padding:16px;background:white;border-radius:10px}form{display:grid;gap:12px;grid-template-columns:1fr 1fr}label{display:grid;gap:5px}input,button{padding:10px;border:1px solid #bbaac9;border-radius:6px;font:inherit;min-width:0}button{background:#493361;color:white;grid-column:1/-1}ul{padding:0;list-style:none;display:grid;gap:8px}@media(max-width:540px){form{grid-template-columns:1fr}}
+</style>
+<script src="app.js" defer></script></head>
+<body><main><h1>Studio Booking</h1><p>Reserve a one-hour slot in a shared practice studio. Times are local to the studio.</p>
+<form id="booking"><label>Activity<input name="purpose" maxlength="80" required></label><label>Start time<input name="slot" type="datetime-local" step="3600" required></label><button>Reserve slot</button></form>
+<p role="status" id="status"></p><h2>Studio schedule</h2><ul id="schedule"></ul></main></body>
+</html>
